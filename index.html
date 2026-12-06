@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device_width,initial-scale=1.0">
+<title>Likhita Sirigineedi | Portfolio</title>
+<!-- My html project-->
+<style>
+  :root {
+    --heading: #6d28d9;         
+    --accent:  #ec4899;  
+    --dark:    #1e1b4b;      
+    --light:   #faf5ff;      
+    --text:    #3b3a4a;      
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+  }
+ h1, h2, h3 { color: var(--heading); font-weight: 800; }
+nav {
+    background: var(--dark);
+    padding: 14px 20px;
+    text-align: center;
+    position: sticky; top: 0; z-index: 10;
+  }
+  nav a {
+    color: #fff; text-decoration: none; font-weight: bold;
+    margin: 0 14px; padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+header {
+    background: linear-gradient(135deg, #6d28d9, #ec4899);
+    text-align: center;
+    padding: 70px 20px 60px;
+    color: #fff;
+  }
+ header h1 { color: #fff; font-size: 2.6rem; margin-top: 18px; }
+  header p  { font-size: 1.15rem; margin-top: 8px; }
+  .avatar {
+    width: 150px; height: 150px; border-radius: 50%;
+    border: 5px solid #fff; background: #fff;
+    box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  }
+section {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(109,40,217,.12);
+    border-top: 6px solid var(--accent);
+  }
+  section h2 { font-size: 1.8rem; margin-bottom: 14px; }
+  b, strong { color: var(--dark); }
+  .highlight { color: var(--accent); font-weight: bold; }
+ .skills { display: flex; flex-wrap: wrap; gap: 16px; list-style: none; }
+  .skills li {
+    flex: 1 1 140px;
+    text-align: center;
+    padding: 20px 10px;
+    border-radius: 14px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.05rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+  }
+  .skills li span { display: block; font-size: 2rem; }
+  .c1 { background: #2563eb; } .c2 { background: #7c3aed; }
+  .c3 { background: #ea580c; } .c4 { background: #059669; }
+  .c5 { background: #db2777; }
+.btn {
+    display: inline-block;
+    background: var(--heading); color: #fff;
+    padding: 12px 26px; border-radius: 30px;
+    text-decoration: none; font-weight: bold;
+    margin-top: 8px;
+  }
+  .btn:hover { background: var(--accent); }
+
+  footer {
+    background: var(--dark); color: #fff;
+    text-align: center; padding: 20px; margin-top: 40px;
+  }
+</style>
+</head>
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+</nav>
+<body>
+<h1>Hi, I'm Likhita Sirigineedi 👋</h1>
+ <p> Iam an enthusiastic computer science engineering student interested in programming and web development.I love learning new technologies and turning ideas into working code.I have hands-on experience with C,C++,Java and Python. I'm a quick learner who likes to keep improving. I'm currently working on strengthening my problem-solving skills.</p>
+<br>
+   
+<p> I'm looking for <span class="highlight">internship and learning opportunities</span>
+    where I can apply my skills, grow as a developer, and contribute to real projects.</p>
+    
+<section id="skills">
+  <h2>💻 My Skills</h2>
+  <ul class="skills">
+    <li class="c1"><span>🔵</span> C Programming</li>
+    <li class="c2"><span>⚙️</span> C++ Programming</li>
+    <li class="c3"><span>☕</span> Java Programming</li>
+    <li class="c4"><span>🐍</span> Python Programming</li>
+    <li class="c5"><span>🌐</span> HTML</li>
+  </ul>
+</section>
+<section id="contact">
+  <h2>🔗 My LinkedIn Account</h2>
+    <a class="btn" href="https://www.linkedin.com/in/likhita-sirigineedi-b79164405/" target="_blank">
+    Visit my LinkedIn profile
+  </a>
+</section>
+</body>
+</html>
